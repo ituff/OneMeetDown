@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OneMeetDown</title>
+  <link rel="stylesheet" href="modal.css">
+  <style>
+    body {
+      width: 350px;
+      margin: 0;
+      padding: 16px;
+      background: var(--omd-bg);
+      color: var(--omd-text);
+      font: 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', sans-serif;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid var(--omd-border);
+    }
+
+    header img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+    }
+
+    h1 {
+      flex: 1;
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    #version {
+      font-size: 11px;
+      color: var(--omd-text-dim);
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+    }
+
+    .status-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      margin-bottom: 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--omd-bg-elevated);
+      border: 1px solid var(--omd-border-strong);
+      color: var(--omd-text-muted);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: var(--omd-text-dim);
+    }
+
+    .status-pill.active {
+      background: rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.4);
+      color: var(--omd-success-text);
+    }
+
+    .status-pill.active .status-dot {
+      background: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+    }
+
+    .status-pill.standby {
+      background: var(--omd-bg-translate);
+      border-color: var(--omd-border-translate);
+      color: var(--omd-bing-badge-text);
+    }
+
+    .status-pill.standby .status-dot {
+      background: var(--omd-bing);
+    }
+
+    .intro {
+      margin: 0 0 12px;
+      color: var(--omd-text-muted);
+      font-size: 12.5px;
+    }
+
+    .card {
+      margin: 0 0 12px;
+      padding: 10px 12px;
+      background: var(--omd-bg-elevated);
+      border: 1px solid var(--omd-border-strong);
+      border-radius: 8px;
+      font-size: 12px;
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--omd-text);
+    }
+
+    .env-group {
+      margin-bottom: 8px;
+    }
+
+    .env-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .env-title {
+      font-weight: 600;
+      color: var(--omd-accent-text);
+      margin-bottom: 2px;
+    }
+
+    .card ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      line-height: 1.6;
+      color: var(--omd-text-muted);
+    }
+
+    code {
+      font: 11px ui-monospace, Menlo, Consolas, monospace;
+      color: var(--omd-text);
+    }
+
+    .setting-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+    .setting-row:last-of-type {
+      margin-bottom: 6px;
+    }
+
+    .setting-row label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--omd-text-muted);
+    }
+
+    .setting-row select {
+      width: 100%;
+    }
+
+    .note {
+      margin: 6px 0 0;
+      font-size: 11px;
+      color: var(--omd-text-dim);
+      line-height: 1.45;
+    }
+
+    footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--omd-border);
+      font-size: 11.5px;
+      color: var(--omd-text-dim);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-row a {
+      color: var(--omd-accent-text);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer-row a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-row .spacer {
+      margin-left: auto;
+    }
+
+    .thanks-row {
+      font-size: 11px;
+      color: var(--omd-text-dim);
+    }
+
+    .thanks-row a {
+      color: var(--omd-text-muted);
+      text-decoration: none;
+    }
+
+    .thanks-row a:hover {
+      text-decoration: underline;
+      color: var(--omd-accent-text);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <h1 data-i18n="popupTitle">OneMeetDown</h1>
+    <span id="version"></span>
+  </header>
+
+  <div id="pageStatus" class="status-pill">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span id="pageStatusText"></span>
+  </div>
+
+  <p class="intro" data-i18n="popupIntro"></p>
+
+  <div class="card">
+    <h2 data-i18n="popupSettingsTitle"></h2>
+    <div class="setting-row">
+      <label for="uiLangSelect" data-i18n="popupUiLangLabel"></label>
+      <select id="uiLangSelect" class="omd-select">
+        <option value="auto" data-i18n="popupUiLangAuto"></option>
+        <option value="zh_CN">简体中文 (zh_CN)</option>
+        <option value="en">English (en)</option>
+        <option value="ja">日本語 (ja)</option>
+        <option value="de">Deutsch (de)</option>
+      </select>
+    </div>
+
+    <div class="setting-row">
+      <label for="defaultTargetLangSelect" data-i18n="popupDefaultTargetLangLabel"></label>
+      <select id="defaultTargetLangSelect" class="omd-select"></select>
+    </div>
+
+    <p class="note" data-i18n="popupTranslationEngineNote"></p>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="popupSupportedSitesTitle"></h2>
+    <div class="env-group">
+      <div class="env-title" data-i18n="popupGroupGlobal"></div>
+      <ul>
+        <li><code>teams.microsoft.com</code> / <code>teams.cloud.microsoft</code></li>
+        <li><code>*.sharepoint.com</code></li>
+      </ul>
+    </div>
+    <div class="env-group">
+      <div class="env-title" data-i18n="popupGroup21Vianet"></div>
+      <ul>
+        <li><code>teams.microsoftonline.cn</code> / <code>teams.microsoft.cn</code></li>
+        <li><code>*.sharepoint.cn</code></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-row">
+      <span id="authorText"></span>
+      <a class="spacer" href="https://github.com/ituff/OneMeetDown" target="_blank" rel="noopener noreferrer" data-i18n="popupGithubLink">GitHub</a>
+      <a href="https://github.com/ituff/OneMeetDown/issues" target="_blank" rel="noopener noreferrer" data-i18n="popupReportIssue">Issues</a>
+    </div>
+    <div class="thanks-row">
+      <span data-i18n="popupThanksPrefix"></span>
+      <a href="https://github.com/brendangooden/ms-teams-sharepoint-downloader" target="_blank" rel="noopener noreferrer">brendangooden/ms-teams-sharepoint-downloader</a>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="translator.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

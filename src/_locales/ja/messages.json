@@ -1,0 +1,491 @@
+{
+  "extName": {
+    "message": "OneMeetDown — Teams 録画・字幕ダウンローダー"
+  },
+  "extShortName": {
+    "message": "OneMeetDown"
+  },
+  "extDescription": {
+    "message": "Microsoft Teams 会議の録画と文字起こし字幕をダウンロードし、無料の Bing 翻訳 API で字幕翻訳が可能。国際版と 21Vianet（中国版）の両方に対応。"
+  },
+  "btnDownload": {
+    "message": "ダウンロード"
+  },
+  "btnCancel": {
+    "message": "キャンセル"
+  },
+  "btnClose": {
+    "message": "閉じる"
+  },
+  "btnOk": {
+    "message": "OK"
+  },
+  "btnReset": {
+    "message": "リセット"
+  },
+  "loadingPreview": {
+    "message": "プレビューを読み込み中..."
+  },
+  "notDetected": {
+    "message": "[未検出]"
+  },
+  "unknownSpeaker": {
+    "message": "不明な発言者"
+  },
+  "errorPrefix": {
+    "message": "エラー: $1"
+  },
+  "menuDownload": {
+    "message": "ダウンロード"
+  },
+  "menuVideoAudio": {
+    "message": "映像 + 音声"
+  },
+  "menuAudioOnly": {
+    "message": "音声のみ"
+  },
+  "menuVideoOnly": {
+    "message": "映像のみ"
+  },
+  "menuTranscript": {
+    "message": "トランスクリプト / 字幕…"
+  },
+  "floatingDownloadTranscript": {
+    "message": "字幕をダウンロード"
+  },
+  "floatingDownloadVideo": {
+    "message": "録画をダウンロード"
+  },
+  "floatingTranscriptReady": {
+    "message": "字幕のダウンロード・翻訳"
+  },
+  "floatingTranscriptWaiting": {
+    "message": "字幕 URL がまだ取得されていません — トランスクリプトパネルを開くか、クリックして取得を試行してください"
+  },
+  "floatingVideoReady": {
+    "message": "会議録画をダウンロード"
+  },
+  "floatingVideoWaiting": {
+    "message": "動画ストリームがまだ取得されていません — 再生を開始するか、しばらくお待ちください"
+  },
+  "legacyDownloadTranscript": {
+    "message": "トランスクリプトをダウンロード"
+  },
+  "transcriptModalTitle": {
+    "message": "字幕のダウンロードと翻訳"
+  },
+  "formatVttTitle": {
+    "message": "WebVTT"
+  },
+  "formatVttDesc": {
+    "message": "タイムスタンプ付きの標準 WebVTT 字幕形式"
+  },
+  "formatSrtTitle": {
+    "message": "SRT"
+  },
+  "formatSrtDesc": {
+    "message": "多くの動画プレーヤーに対応する SubRip 字幕形式"
+  },
+  "formatGroupedTitle": {
+    "message": "発言者別テキスト"
+  },
+  "formatGroupedDesc": {
+    "message": "同一発言者の連続した発話を結合（閲覧・LLM 要約に最適）"
+  },
+  "formatJsonTitle": {
+    "message": "RAW JSON"
+  },
+  "formatJsonDesc": {
+    "message": "全メタデータを含む元の MS Stream JSON 形式"
+  },
+  "toggleSpeakerNames": {
+    "message": "字幕に発言者名を含める"
+  },
+  "toggleSpeakerNamesTooltip": {
+    "message": "各字幕の先頭に発言者名を追加し、プレーヤー上で誰が話しているか表示します"
+  },
+  "toggleTimestamps": {
+    "message": "タイムスタンプを含める"
+  },
+  "toggleTimestampsTooltip": {
+    "message": "各発言ブロックの先頭に開始時刻（例: [00:04:12]）を追加します"
+  },
+  "filenameLabel": {
+    "message": "ファイル名:"
+  },
+  "filenameAutoDetected": {
+    "message": "（自動検出: $1）"
+  },
+  "filenamePlaceholder": {
+    "message": "ファイル名を入力"
+  },
+  "filenameHint": {
+    "message": "基本ファイル名を入力してください。サフィックスは編集可能で形式ごとに記憶されます。"
+  },
+  "filenameSuffixResetTitle": {
+    "message": "この形式のデフォルトサフィックスに戻す"
+  },
+  "filenameRequiredAlert": {
+    "message": "ファイル名を入力してください。"
+  },
+  "btnDownloadJson": {
+    "message": "RAW JSON をダウンロード"
+  },
+  "btnDownloadVtt": {
+    "message": "VTT をダウンロード"
+  },
+  "btnDownloadSrt": {
+    "message": "SRT をダウンロード"
+  },
+  "btnDownloadGrouped": {
+    "message": "発言者別テキストをダウンロード"
+  },
+  "errNoTranscriptData": {
+    "message": "トランスクリプトデータがありません。"
+  },
+  "errDownloadingTranscript": {
+    "message": "トランスクリプトのダウンロードエラー: $1"
+  },
+  "translateSectionTitle": {
+    "message": "字幕翻訳"
+  },
+  "translateBadgeFreeBing": {
+    "message": "Bing 無料 API"
+  },
+  "translateEnableLabel": {
+    "message": "Bing で字幕を翻訳する"
+  },
+  "translateSourceLabel": {
+    "message": "元の言語"
+  },
+  "translateTargetLabel": {
+    "message": "翻訳先"
+  },
+  "translateModeLabel": {
+    "message": "出力形式"
+  },
+  "translateModeTranslatedOnly": {
+    "message": "翻訳文のみ"
+  },
+  "translateModeBilingualOrigTop": {
+    "message": "バイリンガル（原文 + 訳文）"
+  },
+  "translateModeBilingualTransTop": {
+    "message": "バイリンガル（訳文 + 原文）"
+  },
+  "translateAutoDetect": {
+    "message": "自動検出"
+  },
+  "translateBtnStart": {
+    "message": "今すぐ翻訳"
+  },
+  "translateBtnCancel": {
+    "message": "翻訳を中止"
+  },
+  "translateBtnRetranslate": {
+    "message": "再翻訳"
+  },
+  "translateStatusProgress": {
+    "message": "字幕を翻訳中... ($1/$2)"
+  },
+  "translateStatusDone": {
+    "message": "$1 件の字幕を $2 に翻訳しました。"
+  },
+  "translateStatusCached": {
+    "message": "翻訳済み（キャッシュ利用、$1 件）。"
+  },
+  "translateStatusCancelled": {
+    "message": "翻訳をキャンセルしました。"
+  },
+  "translateStatusError": {
+    "message": "翻訳に失敗しました: $1"
+  },
+  "videoModalTitle": {
+    "message": "会議録画のダウンロード"
+  },
+  "videoFormatVideoAudio": {
+    "message": "映像 + 音声"
+  },
+  "videoFormatAudioM4a": {
+    "message": "音声のみ (M4A)"
+  },
+  "videoFormatVideoOnly": {
+    "message": "映像のみ"
+  },
+  "videoSubtitlesToggle": {
+    "message": "MP4 に字幕を埋め込む"
+  },
+  "videoSubtitlesHintDefault": {
+    "message": "発言者名付きの字幕トラックを MP4 に埋め込みます。"
+  },
+  "videoSubtitlesHintNoTranscript": {
+    "message": "この録画にはトランスクリプトがありません"
+  },
+  "videoSubtitlesHintVideoAudioOnly": {
+    "message": "「映像 + 音声」形式のみ対応"
+  },
+  "videoSubtitlesModeLabel": {
+    "message": "埋め込み字幕言語:"
+  },
+  "videoSubtitlesModeOriginal": {
+    "message": "元のトランスクリプト"
+  },
+  "videoSubtitlesModeTranslated": {
+    "message": "翻訳字幕（Bing）"
+  },
+  "videoSubtitlesModeBilingual": {
+    "message": "バイリンガル（原文 + Bing）"
+  },
+  "videoStatusTranslatingSubtitles": {
+    "message": "MP4 用に字幕を翻訳中... ($1/$2)"
+  },
+  "videoParallelLabel": {
+    "message": "並列セグメントダウンロード数"
+  },
+  "videoParallelHint": {
+    "message": "全体の同時接続数 — 高いほど高速ですが 429 制限のリスクが増えます（自動リトライ対応）"
+  },
+  "btnDownloadVideoFormat": {
+    "message": "$1 をダウンロード"
+  },
+  "btnCancelDownload": {
+    "message": "ダウンロードをキャンセル"
+  },
+  "videoAlertKeyLoading": {
+    "message": "準備中 — 動画の復号キーを読み込んでいます。少し待ってから再度クリックしてください。"
+  },
+  "videoAlertManifestMissing": {
+    "message": "動画ストリームがまだ取得されていません。再生を開始するか、少し待ってから再試行してください。"
+  },
+  "videoStatusFetchingTranscript": {
+    "message": "字幕データを取得中..."
+  },
+  "videoStatusFetchingManifest": {
+    "message": "マニフェストを取得中..."
+  },
+  "videoStatusParsingManifest": {
+    "message": "DASH マニフェストを解析中..."
+  },
+  "videoStatusWaitingAudio": {
+    "message": "音声トラックを待機中..."
+  },
+  "videoStatusPreparingSegments": {
+    "message": "セグメントを準備中..."
+  },
+  "videoStatusFetchingKey": {
+    "message": "復号キーを取得中$1..."
+  },
+  "videoStatusFetchingInit": {
+    "message": "初期セグメントを取得中$1..."
+  },
+  "videoStatusDownloadingStart": {
+    "message": "$1 個のセグメントをダウンロード中（$2 並列）..."
+  },
+  "videoStatusDownloadingProgress": {
+    "message": "セグメントをダウンロード中... ($1/$2)"
+  },
+  "videoStatusThrottleBackoff": {
+    "message": "HTTP $1 — $2 秒待機して再試行中（試行 $3）..."
+  },
+  "videoStatusMuxing": {
+    "message": "映像と音声トラックを多重化中..."
+  },
+  "videoStatusBuildingMp4": {
+    "message": "MP4 コンテナを構築中..."
+  },
+  "videoStatusAddingSubtitles": {
+    "message": "字幕トラックを埋め込み中..."
+  },
+  "videoStatusComplete": {
+    "message": "ダウンロード完了！"
+  },
+  "videoStatusCompleteWithSubtitles": {
+    "message": "ダウンロード完了（字幕トラック埋め込み済み）。"
+  },
+  "videoStatusCompleteNoAudio": {
+    "message": "ダウンロード完了（音声トラックが見つからなかったため無音です）。"
+  },
+  "videoStatusCompleteNoAudioOrSubtitles": {
+    "message": "ダウンロード完了（音声トラックが見つからなかったため無音・字幕なしです）。"
+  },
+  "videoStatusCompleteSubtitlesFailed": {
+    "message": "ダウンロード完了（この録画には字幕を埋め込めませんでした）。"
+  },
+  "videoStatusCompleteNoTranscript": {
+    "message": "ダウンロード完了（字幕が見つからなかったため字幕なしで保存）。"
+  },
+  "videoStatusCancelled": {
+    "message": "ダウンロードがキャンセルされました。"
+  },
+  "videoStatusDrmBlocked": {
+    "message": "DRM 保護されているためダウンロードできません。"
+  },
+  "videoErrorCors": {
+    "message": "ブラウザがクロスオリジン（CORS）リクエストをブロックしました。ゲスト視聴や厳格なテナント CDN ポリシーで発生することがあります。"
+  },
+  "videoErrorSessionNotReady": {
+    "message": "動画セッションをまだ読み取れません。再生を開始して数秒待ってから再試行してください。"
+  },
+  "videoErrorRetryExhausted": {
+    "message": "$1 は複数回のリトライ後も失敗しました（HTTP $2）。しばらくしてから再試行してください。"
+  },
+  "drmTitle": {
+    "message": "この動画は DRM で保護されています"
+  },
+  "drmBody1": {
+    "message": "この SharePoint Stream 動画はハードウェア/EME DRM（Widevine / PlayReady / FairPlay）で暗号化されており、再生時のブラウザ CDM でのみ復号できます。"
+  },
+  "drmBody2": {
+    "message": "本拡張機能や他のクライアントツールではダウンロードできません。"
+  },
+  "drmBody3": {
+    "message": "ローカル保存が必要な場合は、会議の主催者に OneDrive または SharePoint 経由で未保護ファイルの共有を依頼してください。"
+  },
+  "noTranscriptTitleNone": {
+    "message": "この会議にはトランスクリプトがありません"
+  },
+  "noTranscriptBodyNone1": {
+    "message": "SharePoint Stream により、この録画にトランスクリプトが存在しないことが確認されました。"
+  },
+  "noTranscriptBodyNoneReasons": {
+    "message": "主な理由:"
+  },
+  "noTranscriptBodyNoneR1": {
+    "message": "会議中に文字起こし（トランスクリプト）が有効になっていなかった。"
+  },
+  "noTranscriptBodyNoneR2": {
+    "message": "録画直後で文字起こし処理がまだ進行中である（数分後に再試行してください）。"
+  },
+  "noTranscriptBodyNoneR3": {
+    "message": "Teams の会議録画ではなく、通常のアップロード動画である。"
+  },
+  "noTranscriptBodyNoneEnd": {
+    "message": "ダウンロード可能な字幕はありません。"
+  },
+  "noTranscriptTitleUnknown": {
+    "message": "トランスクリプトが見つかりませんでした"
+  },
+  "noTranscriptBodyUnknown1": {
+    "message": "この動画にトランスクリプトがあるかどうか確認できませんでした。"
+  },
+  "noTranscriptBodyUnknownHint": {
+    "message": "次の手順をお試しください:"
+  },
+  "noTranscriptBodyUnknownS1": {
+    "message": "動画ページで「トランスクリプト」タブ／パネルを開きます。"
+  },
+  "noTranscriptBodyUnknownS2": {
+    "message": "テキストが表示されたらこのダイアログを閉じて再度ダウンロードをクリックしてください。URL が自動取得されます。"
+  },
+  "noTranscriptBodyUnknownS3": {
+    "message": "トランスクリプトタブがないか空の場合、会議の文字起こしは行われていません。"
+  },
+  "popupTitle": {
+    "message": "OneMeetDown"
+  },
+  "popupIntro": {
+    "message": "Teams、SharePoint、または OneDrive で会議録画を開き、動画上部の「ダウンロード」ボタンを使用してください。"
+  },
+  "popupEnvGlobal": {
+    "message": "国際版 (Global)"
+  },
+  "popupEnv21Vianet": {
+    "message": "21Vianet（中国版）"
+  },
+  "popupSupportedSitesTitle": {
+    "message": "対応環境"
+  },
+  "popupGroupGlobal": {
+    "message": "国際版 Teams / M365"
+  },
+  "popupGroup21Vianet": {
+    "message": "21Vianet 版 Teams / M365（中国）"
+  },
+  "popupSettingsTitle": {
+    "message": "設定"
+  },
+  "popupUiLangLabel": {
+    "message": "表示言語"
+  },
+  "popupUiLangAuto": {
+    "message": "自動（ブラウザ設定）"
+  },
+  "popupDefaultTargetLangLabel": {
+    "message": "字幕の既定翻訳先"
+  },
+  "popupTranslationEngineNote": {
+    "message": "字幕翻訳は Bing の無料翻訳サービスを使用します（API キー不要）。"
+  },
+  "popupStatusReady": {
+    "message": "録画ページで自動有効化済み（$1）"
+  },
+  "popupStatusStandby": {
+    "message": "Teams / SharePoint を検出（$1）— 録画を開くと有効になります"
+  },
+  "popupStatusUnsupported": {
+    "message": "このサイトでは休止中 — Teams / SharePoint でのみ自動有効化"
+  },
+  "popupAuthorLabel": {
+    "message": "作者: $1"
+  },
+  "popupGithubLink": {
+    "message": "GitHub"
+  },
+  "popupReportIssue": {
+    "message": "不具合報告"
+  },
+  "popupThanksPrefix": {
+    "message": "原プロジェクトへの感謝:"
+  },
+  "modalFooterCredit": {
+    "message": "OneMeetDown by $1"
+  },
+  "lang_zh_Hans": {
+    "message": "中国語（簡体字）"
+  },
+  "lang_zh_Hant": {
+    "message": "中国語（繁体字）"
+  },
+  "lang_en": {
+    "message": "英語 (English)"
+  },
+  "lang_ja": {
+    "message": "日本語"
+  },
+  "lang_de": {
+    "message": "ドイツ語 (Deutsch)"
+  },
+  "lang_ko": {
+    "message": "韓国語 (한국어)"
+  },
+  "lang_fr": {
+    "message": "フランス語 (Français)"
+  },
+  "lang_es": {
+    "message": "スペイン語 (Español)"
+  },
+  "lang_pt": {
+    "message": "ポルトガル語 (Português)"
+  },
+  "lang_ru": {
+    "message": "ロシア語 (Русский)"
+  },
+  "lang_it": {
+    "message": "イタリア語 (Italiano)"
+  },
+  "lang_ar": {
+    "message": "アラビア語 (العربية)"
+  },
+  "lang_nl": {
+    "message": "オランダ語 (Nederlands)"
+  },
+  "lang_pl": {
+    "message": "ポーランド語 (Polski)"
+  },
+  "lang_vi": {
+    "message": "ベトナム語 (Tiếng Việt)"
+  },
+  "lang_th": {
+    "message": "タイ語 (ไทย)"
+  }
+}

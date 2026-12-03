@@ -1,0 +1,491 @@
+{
+  "extName": {
+    "message": "OneMeetDown — Teams 会议录像与字幕下载翻译"
+  },
+  "extShortName": {
+    "message": "OneMeetDown"
+  },
+  "extDescription": {
+    "message": "下载 Microsoft Teams 会议录像和转录字幕，支持通过 Bing 免费接口翻译字幕，兼容国际版与世纪互联版 Teams。"
+  },
+  "btnDownload": {
+    "message": "下载"
+  },
+  "btnCancel": {
+    "message": "取消"
+  },
+  "btnClose": {
+    "message": "关闭"
+  },
+  "btnOk": {
+    "message": "确定"
+  },
+  "btnReset": {
+    "message": "重置"
+  },
+  "loadingPreview": {
+    "message": "正在加载预览..."
+  },
+  "notDetected": {
+    "message": "[未检测到]"
+  },
+  "unknownSpeaker": {
+    "message": "未知发言人"
+  },
+  "errorPrefix": {
+    "message": "错误：$1"
+  },
+  "menuDownload": {
+    "message": "下载"
+  },
+  "menuVideoAudio": {
+    "message": "视频 + 音频"
+  },
+  "menuAudioOnly": {
+    "message": "仅音频"
+  },
+  "menuVideoOnly": {
+    "message": "仅视频"
+  },
+  "menuTranscript": {
+    "message": "转录 / 字幕…"
+  },
+  "floatingDownloadTranscript": {
+    "message": "下载字幕"
+  },
+  "floatingDownloadVideo": {
+    "message": "下载录像"
+  },
+  "floatingTranscriptReady": {
+    "message": "下载并翻译转录字幕"
+  },
+  "floatingTranscriptWaiting": {
+    "message": "尚未捕获字幕地址 — 请打开“脚本/转录”面板或点击尝试自动获取"
+  },
+  "floatingVideoReady": {
+    "message": "下载会议录像"
+  },
+  "floatingVideoWaiting": {
+    "message": "尚未捕获视频流 — 请先播放视频或稍候片刻"
+  },
+  "legacyDownloadTranscript": {
+    "message": "下载转录字幕"
+  },
+  "transcriptModalTitle": {
+    "message": "下载与翻译转录字幕"
+  },
+  "formatVttTitle": {
+    "message": "WebVTT 字幕"
+  },
+  "formatVttDesc": {
+    "message": "带时间戳的标准 WebVTT 字幕格式"
+  },
+  "formatSrtTitle": {
+    "message": "SRT 字幕"
+  },
+  "formatSrtDesc": {
+    "message": "通用 SubRip 字幕格式，兼容各类播放器"
+  },
+  "formatGroupedTitle": {
+    "message": "按发言人分组文本"
+  },
+  "formatGroupedDesc": {
+    "message": "合并同一发言人连续内容，适合阅读与 AI 总结"
+  },
+  "formatJsonTitle": {
+    "message": "原始 JSON"
+  },
+  "formatJsonDesc": {
+    "message": "保留完整元数据的 MS Stream 原始格式"
+  },
+  "toggleSpeakerNames": {
+    "message": "字幕中显示发言人"
+  },
+  "toggleSpeakerNamesTooltip": {
+    "message": "在每条字幕前添加发言人姓名，便于播放器显示说话者"
+  },
+  "toggleTimestamps": {
+    "message": "包含时间戳"
+  },
+  "toggleTimestampsTooltip": {
+    "message": "在每位发言人段落前添加开始时间，例如 [00:04:12]"
+  },
+  "filenameLabel": {
+    "message": "文件名："
+  },
+  "filenameAutoDetected": {
+    "message": "（自动检测：$1）"
+  },
+  "filenamePlaceholder": {
+    "message": "请输入文件名"
+  },
+  "filenameHint": {
+    "message": "输入基础文件名；后缀可直接编辑并按格式自动记忆。"
+  },
+  "filenameSuffixResetTitle": {
+    "message": "恢复当前格式的默认后缀"
+  },
+  "filenameRequiredAlert": {
+    "message": "请输入文件名。"
+  },
+  "btnDownloadJson": {
+    "message": "下载原始 JSON"
+  },
+  "btnDownloadVtt": {
+    "message": "下载 VTT 字幕"
+  },
+  "btnDownloadSrt": {
+    "message": "下载 SRT 字幕"
+  },
+  "btnDownloadGrouped": {
+    "message": "下载分组文本"
+  },
+  "errNoTranscriptData": {
+    "message": "暂无可用的字幕数据。"
+  },
+  "errDownloadingTranscript": {
+    "message": "获取字幕失败：$1"
+  },
+  "translateSectionTitle": {
+    "message": "字幕翻译"
+  },
+  "translateBadgeFreeBing": {
+    "message": "Bing 免费翻译"
+  },
+  "translateEnableLabel": {
+    "message": "使用 Bing 翻译字幕"
+  },
+  "translateSourceLabel": {
+    "message": "源语言"
+  },
+  "translateTargetLabel": {
+    "message": "目标语言"
+  },
+  "translateModeLabel": {
+    "message": "输出方式"
+  },
+  "translateModeTranslatedOnly": {
+    "message": "仅译文"
+  },
+  "translateModeBilingualOrigTop": {
+    "message": "双语（原文在上，译文在下）"
+  },
+  "translateModeBilingualTransTop": {
+    "message": "双语（译文在上，原文在下）"
+  },
+  "translateAutoDetect": {
+    "message": "自动检测"
+  },
+  "translateBtnStart": {
+    "message": "立即翻译"
+  },
+  "translateBtnCancel": {
+    "message": "取消翻译"
+  },
+  "translateBtnRetranslate": {
+    "message": "重新翻译"
+  },
+  "translateStatusProgress": {
+    "message": "正在翻译字幕... ($1/$2)"
+  },
+  "translateStatusDone": {
+    "message": "已完成 $1 条字幕翻译（目标：$2）。"
+  },
+  "translateStatusCached": {
+    "message": "译文已就绪（已缓存，$1 条字幕）。"
+  },
+  "translateStatusCancelled": {
+    "message": "已取消翻译。"
+  },
+  "translateStatusError": {
+    "message": "翻译失败：$1"
+  },
+  "videoModalTitle": {
+    "message": "下载会议录像"
+  },
+  "videoFormatVideoAudio": {
+    "message": "视频 + 音频"
+  },
+  "videoFormatAudioM4a": {
+    "message": "仅音频 (M4A)"
+  },
+  "videoFormatVideoOnly": {
+    "message": "仅视频"
+  },
+  "videoSubtitlesToggle": {
+    "message": "将字幕内嵌到 MP4 中"
+  },
+  "videoSubtitlesHintDefault": {
+    "message": "将发言人字幕作为可切换软字幕轨道封装到 MP4 文件中。"
+  },
+  "videoSubtitlesHintNoTranscript": {
+    "message": "该录像没有可用的转录字幕"
+  },
+  "videoSubtitlesHintVideoAudioOnly": {
+    "message": "仅支持“视频 + 音频”格式"
+  },
+  "videoSubtitlesModeLabel": {
+    "message": "内嵌字幕语言："
+  },
+  "videoSubtitlesModeOriginal": {
+    "message": "原始字幕"
+  },
+  "videoSubtitlesModeTranslated": {
+    "message": "翻译字幕（Bing）"
+  },
+  "videoSubtitlesModeBilingual": {
+    "message": "双语字幕（原文 + Bing）"
+  },
+  "videoStatusTranslatingSubtitles": {
+    "message": "正在翻译待内嵌字幕... ($1/$2)"
+  },
+  "videoParallelLabel": {
+    "message": "并行分片下载数"
+  },
+  "videoParallelHint": {
+    "message": "全局并发数 — 越大越快，但更容易触发 429 限流（会自动退避重试）"
+  },
+  "btnDownloadVideoFormat": {
+    "message": "下载 $1"
+  },
+  "btnCancelDownload": {
+    "message": "取消下载"
+  },
+  "videoAlertKeyLoading": {
+    "message": "即将就绪 — 仍在读取视频解密密钥，请稍候片刻后再点击下载。"
+  },
+  "videoAlertManifestMissing": {
+    "message": "尚未捕获到视频流地址，请先点击播放视频或稍等片刻后重试。"
+  },
+  "videoStatusFetchingTranscript": {
+    "message": "正在获取字幕数据..."
+  },
+  "videoStatusFetchingManifest": {
+    "message": "正在获取视频清单..."
+  },
+  "videoStatusParsingManifest": {
+    "message": "正在解析 DASH 清单..."
+  },
+  "videoStatusWaitingAudio": {
+    "message": "正在等待音频轨道..."
+  },
+  "videoStatusPreparingSegments": {
+    "message": "正在准备分片列表..."
+  },
+  "videoStatusFetchingKey": {
+    "message": "正在获取解密密钥$1..."
+  },
+  "videoStatusFetchingInit": {
+    "message": "正在下载初始化分片$1..."
+  },
+  "videoStatusDownloadingStart": {
+    "message": "开始下载 $1 个分片（并发 $2）..."
+  },
+  "videoStatusDownloadingProgress": {
+    "message": "正在下载分片... ($1/$2)"
+  },
+  "videoStatusThrottleBackoff": {
+    "message": "HTTP $1 — 限流退避 $2 秒（第 $3 次重试）..."
+  },
+  "videoStatusMuxing": {
+    "message": "正在混流视频与音频轨道..."
+  },
+  "videoStatusBuildingMp4": {
+    "message": "正在封装 MP4 文件..."
+  },
+  "videoStatusAddingSubtitles": {
+    "message": "正在写入字幕轨道..."
+  },
+  "videoStatusComplete": {
+    "message": "下载完成！"
+  },
+  "videoStatusCompleteWithSubtitles": {
+    "message": "下载完成（已内嵌字幕轨道）。"
+  },
+  "videoStatusCompleteNoAudio": {
+    "message": "下载完成，但未捕获到音频轨道，保存的视频无声音。"
+  },
+  "videoStatusCompleteNoAudioOrSubtitles": {
+    "message": "下载完成，但未捕获到音频轨道，保存的视频无声音且未内嵌字幕。"
+  },
+  "videoStatusCompleteSubtitlesFailed": {
+    "message": "下载完成，但字幕未能内嵌到此录像中。"
+  },
+  "videoStatusCompleteNoTranscript": {
+    "message": "下载完成（未找到字幕，已保存无字幕视频）。"
+  },
+  "videoStatusCancelled": {
+    "message": "下载已取消。"
+  },
+  "videoStatusDrmBlocked": {
+    "message": "受硬 DRM 保护 — 无法下载。"
+  },
+  "videoErrorCors": {
+    "message": "浏览器拦截了跨域分片请求（CORS）。常见于访客会话或租户启用了严格的 CDN 访问策略。"
+  },
+  "videoErrorSessionNotReady": {
+    "message": "暂未读取到视频会话信息，请先开始播放并等待几秒后重试。"
+  },
+  "videoErrorRetryExhausted": {
+    "message": "$1 多次重试后仍失败（HTTP $2），请稍候片刻再试。"
+  },
+  "drmTitle": {
+    "message": "该视频受 DRM 加密保护"
+  },
+  "drmBody1": {
+    "message": "此 SharePoint Stream 视频使用了硬件/EME DRM 加密（Widevine / PlayReady / FairPlay），仅能由浏览器 CDM 模块在播放时解密。"
+  },
+  "drmBody2": {
+    "message": "本扩展及其他客户端下载工具均无法解密并下载此类受保护视频。"
+  },
+  "drmBody3": {
+    "message": "如需离线保存，请联系会议组织者通过 OneDrive 或 SharePoint 直接分享未加密文件。"
+  },
+  "noTranscriptTitleNone": {
+    "message": "此会议没有转录字幕"
+  },
+  "noTranscriptBodyNone1": {
+    "message": "SharePoint Stream 返回此录像未生成任何转录字幕。"
+  },
+  "noTranscriptBodyNoneReasons": {
+    "message": "常见原因："
+  },
+  "noTranscriptBodyNoneR1": {
+    "message": "会议期间未开启实时转录功能。"
+  },
+  "noTranscriptBodyNoneR2": {
+    "message": "会议刚刚结束，转录仍在后台生成中，请几分钟后再试。"
+  },
+  "noTranscriptBodyNoneR3": {
+    "message": "该视频是普通上传的 MP4 文件，而非经过转录的 Teams 会议录像。"
+  },
+  "noTranscriptBodyNoneEnd": {
+    "message": "当前没有可下载的字幕内容。"
+  },
+  "noTranscriptTitleUnknown": {
+    "message": "未能定位到转录字幕"
+  },
+  "noTranscriptBodyUnknown1": {
+    "message": "暂时无法确认此视频是否包含转录字幕。"
+  },
+  "noTranscriptBodyUnknownHint": {
+    "message": "您可以尝试以下步骤："
+  },
+  "noTranscriptBodyUnknownS1": {
+    "message": "在视频页面中打开“转录 / 脚本”面板。"
+  },
+  "noTranscriptBodyUnknownS2": {
+    "message": "看到字幕文本加载出来后，关闭本弹窗并再次点击下载，扩展会自动捕获字幕地址。"
+  },
+  "noTranscriptBodyUnknownS3": {
+    "message": "如果页面没有转录选项卡或内容为空，说明本次会议未启用转录。"
+  },
+  "popupTitle": {
+    "message": "OneMeetDown"
+  },
+  "popupIntro": {
+    "message": "在 Teams、SharePoint 或 OneDrive 中打开会议录像页面，然后点击视频上方的“下载”按钮。"
+  },
+  "popupEnvGlobal": {
+    "message": "国际版 (Global)"
+  },
+  "popupEnv21Vianet": {
+    "message": "世纪互联版 (21Vianet)"
+  },
+  "popupSupportedSitesTitle": {
+    "message": "支持的环境"
+  },
+  "popupGroupGlobal": {
+    "message": "国际版 Teams / M365"
+  },
+  "popupGroup21Vianet": {
+    "message": "世纪互联 Teams / M365"
+  },
+  "popupSettingsTitle": {
+    "message": "偏好设置"
+  },
+  "popupUiLangLabel": {
+    "message": "界面语言"
+  },
+  "popupUiLangAuto": {
+    "message": "跟随浏览器"
+  },
+  "popupDefaultTargetLangLabel": {
+    "message": "默认字幕翻译语言"
+  },
+  "popupTranslationEngineNote": {
+    "message": "字幕翻译使用 Bing 免费翻译接口，无需申请 API Key。"
+  },
+  "popupStatusReady": {
+    "message": "已在录像页面自动启用（$1）"
+  },
+  "popupStatusStandby": {
+    "message": "已识别 Teams / SharePoint（$1）— 打开会议录像即可启用"
+  },
+  "popupStatusUnsupported": {
+    "message": "当前非 Teams 页面，插件保持休眠（更安全）"
+  },
+  "popupAuthorLabel": {
+    "message": "作者：$1"
+  },
+  "popupGithubLink": {
+    "message": "GitHub 仓库"
+  },
+  "popupReportIssue": {
+    "message": "反馈问题"
+  },
+  "popupThanksPrefix": {
+    "message": "致谢原项目"
+  },
+  "modalFooterCredit": {
+    "message": "OneMeetDown · 作者 $1"
+  },
+  "lang_zh_Hans": {
+    "message": "简体中文"
+  },
+  "lang_zh_Hant": {
+    "message": "繁體中文"
+  },
+  "lang_en": {
+    "message": "英语 (English)"
+  },
+  "lang_ja": {
+    "message": "日语 (日本語)"
+  },
+  "lang_de": {
+    "message": "德语 (Deutsch)"
+  },
+  "lang_ko": {
+    "message": "韩语 (한국어)"
+  },
+  "lang_fr": {
+    "message": "法语 (Français)"
+  },
+  "lang_es": {
+    "message": "西班牙语 (Español)"
+  },
+  "lang_pt": {
+    "message": "葡萄牙语 (Português)"
+  },
+  "lang_ru": {
+    "message": "俄语 (Русский)"
+  },
+  "lang_it": {
+    "message": "意大利语 (Italiano)"
+  },
+  "lang_ar": {
+    "message": "阿拉伯语 (العربية)"
+  },
+  "lang_nl": {
+    "message": "荷兰语 (Nederlands)"
+  },
+  "lang_pl": {
+    "message": "波兰语 (Polski)"
+  },
+  "lang_vi": {
+    "message": "越南语 (Tiếng Việt)"
+  },
+  "lang_th": {
+    "message": "泰语 (ไทย)"
+  }
+}

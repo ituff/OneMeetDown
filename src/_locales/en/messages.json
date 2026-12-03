@@ -1,0 +1,491 @@
+{
+  "extName": {
+    "message": "OneMeetDown — Teams Recording & Subtitle Downloader"
+  },
+  "extShortName": {
+    "message": "OneMeetDown"
+  },
+  "extDescription": {
+    "message": "Download Microsoft Teams meeting recordings and transcripts with free Bing subtitle translation. Supports Global & 21Vianet (China)."
+  },
+  "btnDownload": {
+    "message": "Download"
+  },
+  "btnCancel": {
+    "message": "Cancel"
+  },
+  "btnClose": {
+    "message": "Close"
+  },
+  "btnOk": {
+    "message": "OK"
+  },
+  "btnReset": {
+    "message": "Reset"
+  },
+  "loadingPreview": {
+    "message": "Loading preview..."
+  },
+  "notDetected": {
+    "message": "[Not detected]"
+  },
+  "unknownSpeaker": {
+    "message": "Unknown"
+  },
+  "errorPrefix": {
+    "message": "Error: $1"
+  },
+  "menuDownload": {
+    "message": "Download"
+  },
+  "menuVideoAudio": {
+    "message": "Video + audio"
+  },
+  "menuAudioOnly": {
+    "message": "Audio only"
+  },
+  "menuVideoOnly": {
+    "message": "Video only"
+  },
+  "menuTranscript": {
+    "message": "Transcript / Subtitles…"
+  },
+  "floatingDownloadTranscript": {
+    "message": "Download subtitles"
+  },
+  "floatingDownloadVideo": {
+    "message": "Download video"
+  },
+  "floatingTranscriptReady": {
+    "message": "Download & translate transcript"
+  },
+  "floatingTranscriptWaiting": {
+    "message": "Transcript not yet captured — open the Transcript panel or click to try fetching it"
+  },
+  "floatingVideoReady": {
+    "message": "Download video recording"
+  },
+  "floatingVideoWaiting": {
+    "message": "Video stream not yet captured — start playback or wait a moment"
+  },
+  "legacyDownloadTranscript": {
+    "message": "Download Transcript"
+  },
+  "transcriptModalTitle": {
+    "message": "Download & Translate Transcript"
+  },
+  "formatVttTitle": {
+    "message": "WebVTT"
+  },
+  "formatVttDesc": {
+    "message": "Standard WebVTT subtitle format with timestamps"
+  },
+  "formatSrtTitle": {
+    "message": "SRT"
+  },
+  "formatSrtDesc": {
+    "message": "Widely compatible SubRip subtitle format for video players"
+  },
+  "formatGroupedTitle": {
+    "message": "Grouped Text"
+  },
+  "formatGroupedDesc": {
+    "message": "Consecutive lines grouped by speaker, ideal for reading & LLMs"
+  },
+  "formatJsonTitle": {
+    "message": "RAW JSON"
+  },
+  "formatJsonDesc": {
+    "message": "Original MS Stream JSON with full metadata"
+  },
+  "toggleSpeakerNames": {
+    "message": "Include speaker names"
+  },
+  "toggleSpeakerNamesTooltip": {
+    "message": "Adds the speaker's name to each caption line so players display who is speaking"
+  },
+  "toggleTimestamps": {
+    "message": "Include timestamps"
+  },
+  "toggleTimestampsTooltip": {
+    "message": "Adds the time each speaker starts talking, e.g. [00:04:12]"
+  },
+  "filenameLabel": {
+    "message": "Filename:"
+  },
+  "filenameAutoDetected": {
+    "message": "(Auto-detected: $1)"
+  },
+  "filenamePlaceholder": {
+    "message": "Enter filename"
+  },
+  "filenameHint": {
+    "message": "Enter a base filename. The suffix is editable and remembered per format."
+  },
+  "filenameSuffixResetTitle": {
+    "message": "Reset suffix to default for this format"
+  },
+  "filenameRequiredAlert": {
+    "message": "Please enter a filename."
+  },
+  "btnDownloadJson": {
+    "message": "Download RAW JSON"
+  },
+  "btnDownloadVtt": {
+    "message": "Download VTT"
+  },
+  "btnDownloadSrt": {
+    "message": "Download SRT"
+  },
+  "btnDownloadGrouped": {
+    "message": "Download Grouped Text"
+  },
+  "errNoTranscriptData": {
+    "message": "No transcript data available."
+  },
+  "errDownloadingTranscript": {
+    "message": "Error downloading transcript: $1"
+  },
+  "translateSectionTitle": {
+    "message": "Subtitle Translation"
+  },
+  "translateBadgeFreeBing": {
+    "message": "Bing Free API"
+  },
+  "translateEnableLabel": {
+    "message": "Translate subtitles via Bing"
+  },
+  "translateSourceLabel": {
+    "message": "Source"
+  },
+  "translateTargetLabel": {
+    "message": "Target"
+  },
+  "translateModeLabel": {
+    "message": "Output"
+  },
+  "translateModeTranslatedOnly": {
+    "message": "Translation only"
+  },
+  "translateModeBilingualOrigTop": {
+    "message": "Bilingual (Original + Translation)"
+  },
+  "translateModeBilingualTransTop": {
+    "message": "Bilingual (Translation + Original)"
+  },
+  "translateAutoDetect": {
+    "message": "Auto-detect"
+  },
+  "translateBtnStart": {
+    "message": "Translate Now"
+  },
+  "translateBtnCancel": {
+    "message": "Cancel"
+  },
+  "translateBtnRetranslate": {
+    "message": "Re-translate"
+  },
+  "translateStatusProgress": {
+    "message": "Translating subtitles... ($1/$2)"
+  },
+  "translateStatusDone": {
+    "message": "Translated $1 captions to $2."
+  },
+  "translateStatusCached": {
+    "message": "Translation ready (cached, $1 captions)."
+  },
+  "translateStatusCancelled": {
+    "message": "Translation cancelled."
+  },
+  "translateStatusError": {
+    "message": "Translation failed: $1"
+  },
+  "videoModalTitle": {
+    "message": "Download Video Recording"
+  },
+  "videoFormatVideoAudio": {
+    "message": "Video + Audio"
+  },
+  "videoFormatAudioM4a": {
+    "message": "Audio Only (M4A)"
+  },
+  "videoFormatVideoOnly": {
+    "message": "Video Only"
+  },
+  "videoSubtitlesToggle": {
+    "message": "Embed subtitles into MP4"
+  },
+  "videoSubtitlesHintDefault": {
+    "message": "Embeds speaker captions as a selectable MP4 subtitle track."
+  },
+  "videoSubtitlesHintNoTranscript": {
+    "message": "This recording has no transcript"
+  },
+  "videoSubtitlesHintVideoAudioOnly": {
+    "message": "Video + Audio only"
+  },
+  "videoSubtitlesModeLabel": {
+    "message": "Subtitle language:"
+  },
+  "videoSubtitlesModeOriginal": {
+    "message": "Original transcript"
+  },
+  "videoSubtitlesModeTranslated": {
+    "message": "Translated (Bing)"
+  },
+  "videoSubtitlesModeBilingual": {
+    "message": "Bilingual (Original + Bing)"
+  },
+  "videoStatusTranslatingSubtitles": {
+    "message": "Translating subtitles for MP4... ($1/$2)"
+  },
+  "videoParallelLabel": {
+    "message": "Parallel segment downloads"
+  },
+  "videoParallelHint": {
+    "message": "total in flight — higher = faster, but more risk of 429 throttling (auto-retried)"
+  },
+  "btnDownloadVideoFormat": {
+    "message": "Download $1"
+  },
+  "btnCancelDownload": {
+    "message": "Cancel Download"
+  },
+  "videoAlertKeyLoading": {
+    "message": "Almost ready — still reading the video decryption key. Wait a moment, then click Download again."
+  },
+  "videoAlertManifestMissing": {
+    "message": "Video stream not captured yet. Start playback or wait a moment, then try again."
+  },
+  "videoStatusFetchingTranscript": {
+    "message": "Fetching transcript for subtitles..."
+  },
+  "videoStatusFetchingManifest": {
+    "message": "Fetching manifest..."
+  },
+  "videoStatusParsingManifest": {
+    "message": "Parsing manifest..."
+  },
+  "videoStatusWaitingAudio": {
+    "message": "Waiting for audio track..."
+  },
+  "videoStatusPreparingSegments": {
+    "message": "Preparing segments..."
+  },
+  "videoStatusFetchingKey": {
+    "message": "Fetching decryption key$1..."
+  },
+  "videoStatusFetchingInit": {
+    "message": "Fetching init segment$1..."
+  },
+  "videoStatusDownloadingStart": {
+    "message": "Downloading $1 segments ($2 parallel)..."
+  },
+  "videoStatusDownloadingProgress": {
+    "message": "Downloading segments... ($1/$2)"
+  },
+  "videoStatusThrottleBackoff": {
+    "message": "HTTP $1 — backing off $2s (attempt $3)..."
+  },
+  "videoStatusMuxing": {
+    "message": "Muxing video & audio tracks..."
+  },
+  "videoStatusBuildingMp4": {
+    "message": "Building MP4 container..."
+  },
+  "videoStatusAddingSubtitles": {
+    "message": "Embedding subtitle track..."
+  },
+  "videoStatusComplete": {
+    "message": "Download complete!"
+  },
+  "videoStatusCompleteWithSubtitles": {
+    "message": "Download complete, with embedded subtitles."
+  },
+  "videoStatusCompleteNoAudio": {
+    "message": "Download complete, but no audio track was found so the file has no sound."
+  },
+  "videoStatusCompleteNoAudioOrSubtitles": {
+    "message": "Download complete, but no audio track was found so the file has no sound or subtitles."
+  },
+  "videoStatusCompleteSubtitlesFailed": {
+    "message": "Download complete, but subtitles could not be embedded into this recording."
+  },
+  "videoStatusCompleteNoTranscript": {
+    "message": "Download complete (without subtitles: no transcript found)."
+  },
+  "videoStatusCancelled": {
+    "message": "Download cancelled."
+  },
+  "videoStatusDrmBlocked": {
+    "message": "DRM-protected — cannot download."
+  },
+  "videoErrorCors": {
+    "message": "Browser blocked segment fetch (CORS). Common for guest sessions or strict tenant CDN policies."
+  },
+  "videoErrorSessionNotReady": {
+    "message": "Could not read the video session yet. Start playback, wait a few seconds, and try again."
+  },
+  "videoErrorRetryExhausted": {
+    "message": "$1 failed after repeated retries (HTTP $2). Please wait a moment and try again."
+  },
+  "drmTitle": {
+    "message": "This video is DRM-protected"
+  },
+  "drmBody1": {
+    "message": "This SharePoint Stream video uses hardware/EME DRM encryption (Widevine, PlayReady, or FairPlay) that can only be decrypted by the browser's CDM during playback."
+  },
+  "drmBody2": {
+    "message": "It cannot be downloaded by this extension or other client-side tools."
+  },
+  "drmBody3": {
+    "message": "If you need a local copy, ask the meeting organizer to share an unprotected file via OneDrive or SharePoint."
+  },
+  "noTranscriptTitleNone": {
+    "message": "This meeting has no transcript"
+  },
+  "noTranscriptBodyNone1": {
+    "message": "SharePoint Stream reports that no transcript was generated for this recording."
+  },
+  "noTranscriptBodyNoneReasons": {
+    "message": "Common reasons:"
+  },
+  "noTranscriptBodyNoneR1": {
+    "message": "Transcription was not enabled during the meeting."
+  },
+  "noTranscriptBodyNoneR2": {
+    "message": "The recording just finished and transcription is still processing — try again in a few minutes."
+  },
+  "noTranscriptBodyNoneR3": {
+    "message": "The video is a regular uploaded file rather than a transcribed Teams recording."
+  },
+  "noTranscriptBodyNoneEnd": {
+    "message": "There is no transcript available to download."
+  },
+  "noTranscriptTitleUnknown": {
+    "message": "Could not locate a transcript"
+  },
+  "noTranscriptBodyUnknown1": {
+    "message": "We could not confirm whether this video has a transcript."
+  },
+  "noTranscriptBodyUnknownHint": {
+    "message": "Try these steps:"
+  },
+  "noTranscriptBodyUnknownS1": {
+    "message": "Open the Transcript panel/tab on the video page."
+  },
+  "noTranscriptBodyUnknownS2": {
+    "message": "Once text appears, close this dialog and click Download again — the URL will be captured automatically."
+  },
+  "noTranscriptBodyUnknownS3": {
+    "message": "If the Transcript tab is missing or empty, the meeting was not transcribed."
+  },
+  "popupTitle": {
+    "message": "OneMeetDown"
+  },
+  "popupIntro": {
+    "message": "Open a Teams meeting recording in Teams, SharePoint, or OneDrive, then click Download above the video."
+  },
+  "popupEnvGlobal": {
+    "message": "Global (International)"
+  },
+  "popupEnv21Vianet": {
+    "message": "21Vianet (China)"
+  },
+  "popupSupportedSitesTitle": {
+    "message": "Supported Environments"
+  },
+  "popupGroupGlobal": {
+    "message": "International Teams / M365"
+  },
+  "popupGroup21Vianet": {
+    "message": "21Vianet Teams / M365 (China)"
+  },
+  "popupSettingsTitle": {
+    "message": "Preferences"
+  },
+  "popupUiLangLabel": {
+    "message": "Interface language"
+  },
+  "popupUiLangAuto": {
+    "message": "Auto (Browser)"
+  },
+  "popupDefaultTargetLangLabel": {
+    "message": "Default subtitle translation"
+  },
+  "popupTranslationEngineNote": {
+    "message": "Subtitle translation uses Bing's free translation service (no API key required)."
+  },
+  "popupStatusReady": {
+    "message": "Auto-activated on recording page ($1)"
+  },
+  "popupStatusStandby": {
+    "message": "Teams / SharePoint detected ($1) — open a recording to activate"
+  },
+  "popupStatusUnsupported": {
+    "message": "Dormant on this site — auto-activates only on Teams & SharePoint"
+  },
+  "popupAuthorLabel": {
+    "message": "Author: $1"
+  },
+  "popupGithubLink": {
+    "message": "GitHub"
+  },
+  "popupReportIssue": {
+    "message": "Issues"
+  },
+  "popupThanksPrefix": {
+    "message": "Inspired by"
+  },
+  "modalFooterCredit": {
+    "message": "OneMeetDown by $1"
+  },
+  "lang_zh_Hans": {
+    "message": "Chinese (Simplified)"
+  },
+  "lang_zh_Hant": {
+    "message": "Chinese (Traditional)"
+  },
+  "lang_en": {
+    "message": "English"
+  },
+  "lang_ja": {
+    "message": "Japanese"
+  },
+  "lang_de": {
+    "message": "German"
+  },
+  "lang_ko": {
+    "message": "Korean"
+  },
+  "lang_fr": {
+    "message": "French"
+  },
+  "lang_es": {
+    "message": "Spanish"
+  },
+  "lang_pt": {
+    "message": "Portuguese"
+  },
+  "lang_ru": {
+    "message": "Russian"
+  },
+  "lang_it": {
+    "message": "Italian"
+  },
+  "lang_ar": {
+    "message": "Arabic"
+  },
+  "lang_nl": {
+    "message": "Dutch"
+  },
+  "lang_pl": {
+    "message": "Polish"
+  },
+  "lang_vi": {
+    "message": "Vietnamese"
+  },
+  "lang_th": {
+    "message": "Thai"
+  }
+}

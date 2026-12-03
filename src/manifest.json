@@ -1,0 +1,133 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "version": "1.0.0",
+  "description": "__MSG_extDescription__",
+  "author": "ituff",
+  "homepage_url": "https://github.com/ituff/OneMeetDown",
+  "default_locale": "en",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.sharepoint.com/*",
+    "https://*.sharepoint.com.mcas.ms/*",
+    "https://*.svc.ms/*",
+    "https://teams.microsoft.com/*",
+    "https://*.teams.microsoft.com/*",
+    "https://teams.cloud.microsoft/*",
+    "https://teams.live.com/*",
+    "https://teams.microsoft.com.mcas.ms/*",
+    "https://*.sharepoint.cn/*",
+    "https://*.sharepoint.cn.mcas.ms/*",
+    "https://teams.microsoftonline.cn/*",
+    "https://*.teams.microsoftonline.cn/*",
+    "https://teams.microsoft.cn/*",
+    "https://*.svc.ms.cn/*",
+    "https://*.chinacloudapi.cn/*",
+    "https://*.partner.officewebapps.cn/*",
+    "https://*.officewebapps.cn/*",
+    "https://*.sovcloud.cn/*",
+    "https://*.sovcloud-usercontent.cn/*",
+    "https://*.sovcloud-static.cn/*",
+    "https://edge.microsoft.com/*",
+    "https://www.bing.com/*",
+    "https://cn.bing.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.sharepoint.com/*",
+        "https://*.sharepoint.com.mcas.ms/*",
+        "https://teams.microsoft.com/*",
+        "https://*.teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*",
+        "https://teams.live.com/*",
+        "https://teams.microsoft.com.mcas.ms/*",
+        "https://*.sharepoint.cn/*",
+        "https://*.sharepoint.cn.mcas.ms/*",
+        "https://teams.microsoftonline.cn/*",
+        "https://*.teams.microsoftonline.cn/*",
+        "https://teams.microsoft.cn/*"
+      ],
+      "js": [
+        "intercept.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://*.sharepoint.com/*",
+        "https://*.sharepoint.com.mcas.ms/*",
+        "https://teams.microsoft.com/*",
+        "https://*.teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*",
+        "https://teams.live.com/*",
+        "https://teams.microsoft.com.mcas.ms/*",
+        "https://*.sharepoint.cn/*",
+        "https://*.sharepoint.cn.mcas.ms/*",
+        "https://teams.microsoftonline.cn/*",
+        "https://*.teams.microsoftonline.cn/*",
+        "https://teams.microsoft.cn/*"
+      ],
+      "js": [
+        "i18n.js",
+        "translator.js",
+        "content.js"
+      ],
+      "css": [
+        "modal.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "__MSG_extName__",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "intercept.js",
+        "mux-worker.js",
+        "_locales/en/messages.json",
+        "_locales/zh_CN/messages.json",
+        "_locales/ja/messages.json",
+        "_locales/de/messages.json"
+      ],
+      "matches": [
+        "https://*.sharepoint.com/*",
+        "https://*.sharepoint.com.mcas.ms/*",
+        "https://teams.microsoft.com/*",
+        "https://*.teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*",
+        "https://teams.live.com/*",
+        "https://teams.microsoft.com.mcas.ms/*",
+        "https://*.sharepoint.cn/*",
+        "https://*.sharepoint.cn.mcas.ms/*",
+        "https://teams.microsoftonline.cn/*",
+        "https://*.teams.microsoftonline.cn/*",
+        "https://teams.microsoft.cn/*"
+      ]
+    }
+  ]
+}

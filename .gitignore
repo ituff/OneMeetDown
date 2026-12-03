@@ -1,0 +1,7 @@
+releases/
+*.zip
+*.crx
+*.pem
+.DS_Store
+Thumbs.db
+node_modules/

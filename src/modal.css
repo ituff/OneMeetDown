@@ -1,0 +1,1020 @@
+/* ============================================================================
+   OneMeetDown Theme Tokens — Light & Dark mode
+   ============================================================================ */
+:root {
+  --omd-bg:                  #ffffff;
+  --omd-bg-elevated:         #f8f9fa;
+  --omd-bg-input:            #ffffff;
+  --omd-bg-backdrop:         rgba(0, 0, 0, 0.7);
+  --omd-bg-backdrop-warning: rgba(0, 0, 0, 0.78);
+  --omd-bg-sample:           #f4f5f7;
+  --omd-bg-cancel:           #f0f0f2;
+  --omd-bg-cancel-hover:     #e2e2e6;
+  --omd-bg-format-hover:     #f5f7ff;
+  --omd-bg-format-selected:  #eef1ff;
+  --omd-bg-video-hover:      #fef5f5;
+  --omd-bg-video-selected:   #fef0f0;
+  --omd-bg-translate:        #f4f7fe;
+  --omd-bg-progress-track:   #e0e2e8;
+  --omd-bg-filename-error:   #fff0f0;
+
+  --omd-text:                #242428;
+  --omd-text-strong:         #000000;
+  --omd-text-muted:          #5c5c66;
+  --omd-text-dim:            #8a8a96;
+  --omd-text-placeholder:    #a4a4b0;
+  --omd-text-status:         #4a4a55;
+
+  --omd-border:              #eaecef;
+  --omd-border-strong:       #d5d9e2;
+  --omd-border-translate:    #cfd9fb;
+
+  --omd-accent:              #5b67e0;
+  --omd-accent-text:         #4f5bd5;
+  --omd-accent-grad-start:   #5b67e0;
+  --omd-accent-grad-end:     #764ba2;
+  --omd-accent-shadow-tint:  rgba(91, 103, 224, 0.22);
+
+  --omd-bing:                #0078d4;
+  --omd-bing-hover:          #106ebe;
+  --omd-bing-badge-bg:       rgba(0, 120, 212, 0.12);
+  --omd-bing-badge-text:     #0063b1;
+
+  --omd-danger:              #e74c3c;
+  --omd-danger-strong:       #c0392b;
+  --omd-danger-darker:       #a93225;
+  --omd-danger-tint:         rgba(231, 76, 60, 0.2);
+
+  --omd-success-grad-start:  #27ae60;
+  --omd-success-grad-end:    #1e8449;
+  --omd-success-text:        #1e7e34;
+
+  --omd-warn-amber:          #d68910;
+  --omd-warn-amber-strong:   #b9770e;
+
+  --omd-shadow-modal:        0 12px 42px rgba(0, 0, 0, 0.3);
+  --omd-shadow-overlay:      0 18px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================================================================
+   Shared Modal Layout
+   ============================================================================ */
+#omdTranscriptModal,
+#omdVideoModal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--omd-bg-backdrop);
+  z-index: 2147483640;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', sans-serif;
+}
+
+#omdTranscriptModal.show,
+#omdVideoModal.show {
+  display: flex;
+}
+
+.omd-modal-content {
+  background: var(--omd-bg);
+  color: var(--omd-text);
+  border-radius: 12px;
+  padding: 22px 24px;
+  max-width: 1120px;
+  width: 94%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--omd-shadow-modal);
+  box-sizing: border-box;
+}
+
+.omd-video-modal-content {
+  max-width: 760px;
+}
+
+.omd-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--omd-border);
+  padding-bottom: 10px;
+}
+
+.omd-modal-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--omd-text);
+}
+
+.omd-modal-close {
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: var(--omd-text-dim);
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.omd-modal-close:hover {
+  color: var(--omd-text);
+  background: var(--omd-bg-elevated);
+}
+
+/* ============================================================================
+   Transcript Format Cards (4-column responsive grid)
+   ============================================================================ */
+.omd-format-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 960px) {
+  .omd-format-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .omd-format-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+.omd-format-option {
+  min-width: 0;
+  border: 2px solid var(--omd-border-strong);
+  border-radius: 8px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.omd-format-option:hover {
+  border-color: var(--omd-accent);
+  background: var(--omd-bg-format-hover);
+}
+
+.omd-format-option.selected {
+  border-color: var(--omd-accent);
+  background: var(--omd-bg-format-selected);
+  box-shadow: 0 0 0 2px var(--omd-accent-shadow-tint);
+}
+
+.omd-format-option h3 {
+  margin: 0 0 6px 0;
+  color: var(--omd-accent-text);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.omd-format-badge {
+  display: inline-block;
+  font-size: 11px;
+  background: var(--omd-accent);
+  color: #ffffff;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.omd-format-option p {
+  margin: 0 0 10px 0;
+  color: var(--omd-text-muted);
+  font-size: 12px;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+/* Toggle Switches */
+.omd-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  color: var(--omd-text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.omd-toggle input[type="checkbox"] {
+  appearance: none;
+  position: relative;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 16px;
+  margin: 0;
+  border-radius: 8px;
+  background: var(--omd-border-strong);
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.omd-toggle input[type="checkbox"]::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform 0.18s ease;
+}
+
+.omd-toggle input[type="checkbox"]:checked {
+  background: var(--omd-accent);
+}
+
+.omd-toggle input[type="checkbox"]:checked::after {
+  transform: translateX(12px);
+}
+
+.omd-toggle:has(input:checked) {
+  color: var(--omd-text);
+}
+
+.omd-format-sample {
+  background: var(--omd-bg-sample);
+  border-radius: 5px;
+  padding: 9px 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--omd-text);
+  height: 120px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* ============================================================================
+   Bing Free Translation Panel
+   ============================================================================ */
+.omd-translate-panel {
+  margin: 14px 0;
+  padding: 14px 16px;
+  background: var(--omd-bg-translate);
+  border: 1px solid var(--omd-border-translate);
+  border-radius: 8px;
+}
+
+.omd-translate-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.omd-translate-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.omd-translate-toggle {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--omd-text);
+}
+
+.omd-translate-toggle input[type="checkbox"]:checked {
+  background: var(--omd-bing);
+}
+
+.omd-bing-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--omd-bing-badge-bg);
+  color: var(--omd-bing-badge-text);
+}
+
+.omd-translate-controls {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--omd-border-translate);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.omd-translate-controls[hidden] {
+  display: none;
+}
+
+.omd-translate-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.omd-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 150px;
+  flex: 1 1 160px;
+}
+
+.omd-field label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--omd-text-muted);
+}
+
+.omd-select {
+  padding: 7px 10px;
+  border: 1px solid var(--omd-border-strong);
+  border-radius: 6px;
+  background: var(--omd-bg-input);
+  color: var(--omd-text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.omd-select:focus {
+  outline: none;
+  border-color: var(--omd-bing);
+}
+
+.omd-translate-action-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--omd-bing);
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  height: 34px;
+  transition: background 0.15s ease;
+}
+
+.omd-translate-action-btn:hover {
+  background: var(--omd-bing-hover);
+}
+
+.omd-translate-action-btn.cancelling {
+  background: var(--omd-bg-cancel);
+  color: var(--omd-text-muted);
+}
+
+.omd-translate-progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.omd-translate-progress-wrap[hidden] {
+  display: none;
+}
+
+.omd-progress-track {
+  height: 7px;
+  background: var(--omd-bg-progress-track);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.omd-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--omd-bing), #38a1ff);
+  border-radius: 4px;
+  transition: width 0.2s ease;
+}
+
+.omd-progress-bar.complete {
+  background: linear-gradient(90deg, var(--omd-success-grad-end), var(--omd-success-grad-start));
+}
+
+.omd-progress-bar.error {
+  background: linear-gradient(90deg, var(--omd-danger), var(--omd-danger-strong));
+}
+
+.omd-status-text {
+  font-size: 12px;
+  color: var(--omd-text-status);
+  min-height: 16px;
+}
+
+.omd-status-text.success {
+  color: var(--omd-success-text);
+}
+
+.omd-status-text.error {
+  color: var(--omd-danger-strong);
+}
+
+/* ============================================================================
+   Filename Section
+   ============================================================================ */
+.omd-filename-section {
+  margin: 14px 0;
+  padding: 14px 16px;
+  background: var(--omd-bg-elevated);
+  border-radius: 8px;
+  border: 1px solid var(--omd-border-strong);
+}
+
+.omd-filename-label {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--omd-text);
+  flex-wrap: wrap;
+}
+
+.omd-auto-detected {
+  font-size: 12px;
+  color: var(--omd-text-dim);
+  font-weight: normal;
+  font-style: italic;
+}
+
+.omd-filename-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--omd-bg-input);
+  border: 2px solid var(--omd-border-strong);
+  border-radius: 6px;
+  padding: 2px 8px;
+  transition: border-color 0.2s ease;
+}
+
+.omd-filename-input-wrap:focus-within {
+  border-color: var(--omd-accent);
+}
+
+.omd-filename-input {
+  flex: 1;
+  min-width: 120px;
+  border: none;
+  outline: none;
+  padding: 8px 6px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--omd-text);
+  background: transparent;
+}
+
+.omd-filename-input.error {
+  background: var(--omd-bg-filename-error);
+}
+
+.omd-filename-suffix,
+.omd-filename-extension {
+  color: var(--omd-text-dim);
+  font-size: 13px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  white-space: nowrap;
+}
+
+.omd-filename-suffix {
+  flex: 0 0 auto;
+  border: none;
+  border-bottom: 1px dashed transparent;
+  outline: none;
+  padding: 0;
+  background: transparent;
+  cursor: text;
+}
+
+.omd-filename-suffix:hover,
+.omd-filename-suffix:focus {
+  color: var(--omd-text);
+  border-bottom-color: var(--omd-text-dim);
+}
+
+.omd-filename-suffix-reset {
+  flex: 0 0 auto;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--omd-text-dim);
+  font-size: 14px;
+  line-height: 1;
+  padding: 3px 5px;
+  cursor: pointer;
+}
+
+.omd-filename-suffix-reset:hover {
+  color: var(--omd-accent);
+  background: var(--omd-bg-elevated);
+}
+
+.omd-filename-suffix-reset[hidden] {
+  display: none;
+}
+
+.omd-filename-hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--omd-text-muted);
+}
+
+/* ============================================================================
+   Modal Actions
+   ============================================================================ */
+.omd-modal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--omd-border);
+  flex-wrap: wrap;
+}
+
+.omd-modal-actions-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.omd-modal-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--omd-text-dim);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.omd-modal-credit:hover {
+  color: var(--omd-accent-text);
+  background: var(--omd-bg-elevated);
+}
+
+.omd-modal-credit svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.omd-btn {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, background 0.15s ease;
+  font-family: inherit;
+}
+
+.omd-btn-cancel {
+  background: var(--omd-bg-cancel);
+  color: var(--omd-text-muted);
+}
+
+.omd-btn-cancel:hover {
+  background: var(--omd-bg-cancel-hover);
+}
+
+.omd-btn-primary {
+  background: linear-gradient(135deg, var(--omd-accent-grad-start) 0%, var(--omd-accent-grad-end) 100%);
+  color: #ffffff;
+}
+
+.omd-btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.omd-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.omd-btn-video {
+  background: linear-gradient(135deg, var(--omd-danger) 0%, var(--omd-danger-strong) 100%);
+  color: #ffffff;
+}
+
+.omd-btn-video:hover {
+  filter: brightness(1.06);
+}
+
+.omd-btn-video:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.omd-btn-video.cancelling {
+  background: var(--omd-bg-cancel);
+  color: var(--omd-text-muted);
+}
+
+/* ============================================================================
+   Video Modal Cards & Subtitles Option
+   ============================================================================ */
+.omd-video-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.omd-video-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  border: 2px solid var(--omd-border-strong);
+  border-radius: 8px;
+  padding: 12px 10px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  flex: 1 1 120px;
+  text-align: center;
+}
+
+.omd-video-card:hover {
+  border-color: var(--omd-danger);
+  background: var(--omd-bg-video-hover);
+}
+
+.omd-video-card.selected {
+  border-color: var(--omd-danger);
+  background: var(--omd-bg-video-selected);
+  box-shadow: 0 0 0 2px var(--omd-danger-tint);
+}
+
+.omd-video-card-icon {
+  font-size: 22px;
+}
+
+.omd-video-card h3 {
+  margin: 0;
+  font-size: 13px;
+  color: var(--omd-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.omd-video-card .omd-format-badge {
+  background: var(--omd-danger);
+}
+
+.omd-video-subtitles-box {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--omd-bg-elevated);
+  border: 1px solid var(--omd-border);
+  margin-bottom: 12px;
+}
+
+.omd-video-subtitles-toggle {
+  flex-wrap: wrap;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.omd-video-subtitles-toggle input[type="checkbox"]:checked {
+  background: var(--omd-danger);
+}
+
+.omd-video-subtitles-toggle:has(input:disabled) {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.omd-video-subtitles-hint {
+  font-size: 12px;
+  font-weight: normal;
+  font-style: italic;
+  color: var(--omd-text-dim);
+}
+
+.omd-video-sub-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--omd-border);
+  font-size: 12px;
+}
+
+.omd-video-sub-options[hidden] {
+  display: none;
+}
+
+.omd-parallel-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 4px;
+  font-size: 13px;
+  color: var(--omd-text-dim);
+  flex-wrap: wrap;
+}
+
+.omd-parallel-label {
+  color: var(--omd-text);
+  font-weight: 600;
+}
+
+.omd-parallel-hint {
+  font-size: 12px;
+  color: var(--omd-text-dim);
+  font-style: italic;
+}
+
+.omd-video-progress-section {
+  margin: 12px 0;
+}
+
+/* ============================================================================
+   Command-bar Menu & Floating Bar
+   ============================================================================ */
+#omdCustomDownloadMenu {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#omdCustomDownloadMenu .omd-cmd-icon,
+#omdCustomDownloadMenu .omd-cmd-chevron {
+  display: inline-flex;
+}
+
+#omdCustomDownloadMenu .omd-cmd-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: #5b5fc7;
+}
+
+#omdCustomDownloadMenu[data-omd-theme="dark"] .omd-cmd-icon svg {
+  fill: #9ea2ff;
+}
+
+#omdCustomDownloadMenu .omd-cmd-chevron svg {
+  width: 10px;
+  height: 10px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+#omdCustomDownloadMenu.omd-cmd-fallback {
+  height: 32px;
+  padding: 0 8px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#omdCustomDownloadMenu.omd-cmd-fallback:hover {
+  background: rgba(127, 127, 127, 0.15);
+}
+
+#omdDownloadMenu {
+  --omd-menu-bg:     #ffffff;
+  --omd-menu-text:   #242424;
+  --omd-menu-dim:    #707070;
+  --omd-menu-hover:  #f5f5f5;
+  --omd-menu-border: #e0e0e0;
+  --omd-menu-icon:   #5b5fc7;
+  position: fixed;
+  z-index: 2147483630;
+  min-width: 260px;
+  padding: 4px 0;
+  border-radius: 6px;
+  background: var(--omd-menu-bg);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18), 0 0 1px rgba(0, 0, 0, 0.3);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+#omdDownloadMenu[data-omd-theme="dark"] {
+  --omd-menu-bg:     #292929;
+  --omd-menu-text:   #ffffff;
+  --omd-menu-dim:    #adadad;
+  --omd-menu-hover:  #3d3d3d;
+  --omd-menu-border: #3d3d3d;
+  --omd-menu-icon:   #9ea2ff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5), 0 0 1px rgba(255, 255, 255, 0.25);
+}
+
+.omd-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  color: var(--omd-menu-text);
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.omd-menu-item:hover,
+.omd-menu-item:focus-visible {
+  background: var(--omd-menu-hover);
+  outline: none;
+}
+
+.omd-menu-icon {
+  display: inline-flex;
+}
+
+.omd-menu-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--omd-menu-icon);
+  stroke-width: 1.5;
+}
+
+.omd-menu-hint {
+  margin-left: auto;
+  padding-left: 14px;
+  font-size: 11px;
+  color: var(--omd-menu-dim);
+}
+
+.omd-menu-separator {
+  height: 1px;
+  margin: 4px 0;
+  background: var(--omd-menu-border);
+}
+
+/* ============================================================================
+   Warning Overlays (DRM & No Transcript)
+   ============================================================================ */
+#omdDrmOverlay,
+#omdNoTranscriptOverlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--omd-bg-backdrop-warning);
+  z-index: 2147483645;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+#omdDrmOverlay.show,
+#omdNoTranscriptOverlay.show {
+  display: flex;
+}
+
+.omd-alert-dialog {
+  background: var(--omd-bg);
+  border-radius: 14px;
+  max-width: 540px;
+  width: 100%;
+  padding: 26px 28px;
+  box-shadow: var(--omd-shadow-overlay);
+  color: var(--omd-text);
+}
+
+.omd-alert-dialog.drm {
+  border: 3px solid var(--omd-danger-strong);
+}
+
+.omd-alert-dialog.info {
+  border: 3px solid var(--omd-warn-amber);
+}
+
+.omd-alert-icon {
+  font-size: 42px;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.omd-alert-dialog h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.omd-alert-dialog.drm h2 { color: var(--omd-danger-strong); }
+.omd-alert-dialog.info h2 { color: var(--omd-warn-amber-strong); }
+
+.omd-alert-dialog p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--omd-text);
+}
+
+.omd-alert-dialog ul {
+  margin: 6px 0 12px;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--omd-text);
+}
+
+.omd-alert-actions {
+  margin-top: 16px;
+  text-align: right;
+}
+
+.omd-alert-dialog.drm button {
+  background: var(--omd-danger-strong);
+  color: #ffffff;
+}
+
+.omd-alert-dialog.info button {
+  background: var(--omd-warn-amber);
+  color: #ffffff;
+}
+
+/* ============================================================================
+   Dark Mode Overrides
+   ============================================================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --omd-bg:                  #1f1f24;
+    --omd-bg-elevated:         #27272e;
+    --omd-bg-input:            #16161b;
+    --omd-bg-backdrop:         rgba(0, 0, 0, 0.78);
+    --omd-bg-backdrop-warning: rgba(0, 0, 0, 0.84);
+    --omd-bg-sample:           #16161b;
+    --omd-bg-cancel:           #2c2c34;
+    --omd-bg-cancel-hover:     #383842;
+    --omd-bg-format-hover:     #232638;
+    --omd-bg-format-selected:  #1f233b;
+    --omd-bg-video-hover:      #2c1f1f;
+    --omd-bg-video-selected:   #311b1b;
+    --omd-bg-translate:        #1d2433;
+    --omd-bg-progress-track:   #34343e;
+    --omd-bg-filename-error:   #3a1c1c;
+
+    --omd-text:                #e4e4ec;
+    --omd-text-strong:         #ffffff;
+    --omd-text-muted:          #b0b0bc;
+    --omd-text-dim:            #848492;
+    --omd-text-placeholder:    #5d5d6a;
+    --omd-text-status:         #b0b0bc;
+
+    --omd-border:              #2f2f38;
+    --omd-border-strong:       #3d3d48;
+    --omd-border-translate:    #2d3f66;
+
+    --omd-accent-text:         #92a2ff;
+    --omd-accent-shadow-tint:  rgba(146, 162, 255, 0.28);
+    --omd-bing-badge-bg:       rgba(56, 161, 255, 0.18);
+    --omd-bing-badge-text:     #7cc4ff;
+    --omd-success-text:        #5fd38d;
+    --omd-danger-tint:         rgba(255, 107, 91, 0.28);
+
+    --omd-shadow-modal:        0 14px 50px rgba(0, 0, 0, 0.6);
+    --omd-shadow-overlay:      0 20px 70px rgba(0, 0, 0, 0.7);
+  }
+}
