@@ -440,6 +440,48 @@
   "modalFooterCredit": {
     "message": "OneMeetDown by $1"
   },
+  "popupTabHome": {
+    "message": "ホーム"
+  },
+  "popupTabAbout": {
+    "message": "概要"
+  },
+  "aboutPageTitle": {
+    "message": "OneMeetDown について"
+  },
+  "aboutSubtitle": {
+    "message": "無料 Bing 翻訳対応 Teams 録画・字幕ダウンローダー"
+  },
+  "aboutInfoTitle": {
+    "message": "プロジェクト情報"
+  },
+  "aboutVersionLabel": {
+    "message": "バージョン"
+  },
+  "aboutAuthorLabel": {
+    "message": "作者"
+  },
+  "aboutRepoLabel": {
+    "message": "GitHub リポジトリ"
+  },
+  "aboutLicenseLabel": {
+    "message": "ライセンス"
+  },
+  "aboutWechatTitle": {
+    "message": "WeChat 公式アカウント"
+  },
+  "aboutWechatDesc": {
+    "message": "WeChat で QR コードをスキャンして作者の公式アカウントをフォローできます。"
+  },
+  "aboutThanksTitle": {
+    "message": "謝辞"
+  },
+  "aboutThanksDesc": {
+    "message": "Brendan Gooden 氏によるオープンソースプロジェクト ms-teams-sharepoint-downloader に感謝いたします。"
+  },
+  "aboutOpenFullPage": {
+    "message": "概要ページを新しいタブで開く"
+  },
   "lang_zh_Hans": {
     "message": "中国語（簡体字）"
   },

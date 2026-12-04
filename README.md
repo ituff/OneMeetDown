@@ -125,8 +125,20 @@ Special thanks to **Brendan Gooden** and the original open-source project **[bre
 
 ---
 
-## Author & License
+## Author, WeChat Official Account & License
 
 - **Author**: [ituff](https://github.com/ituff)
 - **Repository**: [https://github.com/ituff/OneMeetDown](https://github.com/ituff/OneMeetDown)
 - **License**: [MIT](LICENSE)
+
+<p align="center">
+  <img src="docs/images/wechat-qrcode.png" alt="WeChat Official Account QR Code" width="200" /><br/>
+  <sub>Scan with WeChat to follow the author's official account (关注作者微信公众号)</sub>
+</p>
+
+<details>
+  <summary>Preview: Built-in About Page (accessible via Popup → About tab or Extension Options)</summary>
+  <p align="center">
+    <img src="docs/images/screenshot-about.png" alt="OneMeetDown About Page" width="76%" />
+  </p>
+</details>

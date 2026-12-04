@@ -440,6 +440,48 @@
   "modalFooterCredit": {
     "message": "OneMeetDown von $1"
   },
+  "popupTabHome": {
+    "message": "Start"
+  },
+  "popupTabAbout": {
+    "message": "Über"
+  },
+  "aboutPageTitle": {
+    "message": "Über OneMeetDown"
+  },
+  "aboutSubtitle": {
+    "message": "Teams Aufnahme- & Untertitel-Downloader mit kostenloser Bing-Übersetzung"
+  },
+  "aboutInfoTitle": {
+    "message": "Projektinformationen"
+  },
+  "aboutVersionLabel": {
+    "message": "Version"
+  },
+  "aboutAuthorLabel": {
+    "message": "Autor"
+  },
+  "aboutRepoLabel": {
+    "message": "GitHub-Repository"
+  },
+  "aboutLicenseLabel": {
+    "message": "Lizenz"
+  },
+  "aboutWechatTitle": {
+    "message": "WeChat Official Account"
+  },
+  "aboutWechatDesc": {
+    "message": "Mit WeChat scannen, um dem offiziellen Kanal des Autors zu folgen."
+  },
+  "aboutThanksTitle": {
+    "message": "Danksagung"
+  },
+  "aboutThanksDesc": {
+    "message": "Inspiriert vom Open-Source-Projekt ms-teams-sharepoint-downloader von Brendan Gooden."
+  },
+  "aboutOpenFullPage": {
+    "message": "Vollständige Info-Seite öffnen"
+  },
   "lang_zh_Hans": {
     "message": "Chinesisch (Vereinfacht)"
   },

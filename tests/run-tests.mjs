@@ -34,6 +34,10 @@ await test('manifest.json is valid MV3 and references existing files', () => {
   assert.equal(manifest.default_locale, 'en');
   assert.equal(manifest.background.service_worker, 'background.js');
   assert.ok(fs.existsSync(path.join(srcDir, manifest.background.service_worker)));
+  assert.equal(manifest.options_ui?.page, 'about.html');
+  assert.ok(fs.existsSync(path.join(srcDir, 'about.html')), 'Missing about.html');
+  assert.ok(fs.existsSync(path.join(srcDir, 'about.js')), 'Missing about.js');
+  assert.ok(fs.existsSync(path.join(srcDir, 'assets', 'wechat-qrcode.png')), 'Missing WeChat QR asset');
 
   // Verify icons exist
   for (const iconPath of Object.values(manifest.icons)) {

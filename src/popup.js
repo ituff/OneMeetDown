@@ -6,8 +6,18 @@
   const TRANSLATOR = window.OMD_TRANSLATOR;
 
   const manifest = chrome.runtime.getManifest();
-  document.getElementById('version').textContent = 'v' + manifest.version;
+  const versionStr = 'v' + manifest.version;
   const authorName = manifest.author || 'ituff';
+  const repoUrl = manifest.homepage_url || 'https://github.com/ituff/OneMeetDown';
+
+  document.getElementById('version').textContent = versionStr;
+  document.getElementById('aboutVersionVal').textContent = `${versionStr} (MV${manifest.manifest_version})`;
+  const aboutAuthorLink = document.getElementById('aboutAuthorLink');
+  aboutAuthorLink.textContent = authorName;
+  aboutAuthorLink.href = `https://github.com/${encodeURIComponent(authorName)}`;
+  const aboutRepoLink = document.getElementById('aboutRepoLink');
+  aboutRepoLink.href = repoUrl;
+  aboutRepoLink.textContent = repoUrl.replace(/^https?:\/\/github\.com\//i, '');
 
   await I18N.init();
 
@@ -17,7 +27,35 @@
   const statusTextEl = document.getElementById('pageStatusText');
   const authorTextEl = document.getElementById('authorText');
 
+  const tabBtnHome = document.getElementById('tabBtnHome');
+  const tabBtnAbout = document.getElementById('tabBtnAbout');
+  const panelHome = document.getElementById('panelHome');
+  const panelAbout = document.getElementById('panelAbout');
+  const openAboutPageBtn = document.getElementById('openAboutPageBtn');
+
   let savedTargetLang = null;
+
+  function switchTab(tab) {
+    const isAbout = tab === 'about';
+    tabBtnHome.classList.toggle('active', !isAbout);
+    tabBtnAbout.classList.toggle('active', isAbout);
+    tabBtnHome.setAttribute('aria-selected', String(!isAbout));
+    tabBtnAbout.setAttribute('aria-selected', String(isAbout));
+    panelHome.hidden = isAbout;
+    panelAbout.hidden = !isAbout;
+  }
+
+  tabBtnHome.addEventListener('click', () => switchTab('home'));
+  tabBtnAbout.addEventListener('click', () => switchTab('about'));
+
+  openAboutPageBtn.addEventListener('click', () => {
+    const url = chrome.runtime.getURL('about.html');
+    if (chrome.tabs && typeof chrome.tabs.create === 'function') {
+      chrome.tabs.create({ url });
+    } else {
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+  });
 
   function renderTranslations() {
     document.title = I18N.t('popupTitle');

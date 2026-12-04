@@ -440,6 +440,48 @@
   "modalFooterCredit": {
     "message": "OneMeetDown · 作者 $1"
   },
+  "popupTabHome": {
+    "message": "首页"
+  },
+  "popupTabAbout": {
+    "message": "关于"
+  },
+  "aboutPageTitle": {
+    "message": "关于 OneMeetDown"
+  },
+  "aboutSubtitle": {
+    "message": "Teams 会议录像与字幕下载翻译插件（国际版 & 世纪互联）"
+  },
+  "aboutInfoTitle": {
+    "message": "项目信息"
+  },
+  "aboutVersionLabel": {
+    "message": "当前版本"
+  },
+  "aboutAuthorLabel": {
+    "message": "项目作者"
+  },
+  "aboutRepoLabel": {
+    "message": "项目地址"
+  },
+  "aboutLicenseLabel": {
+    "message": "开源协议"
+  },
+  "aboutWechatTitle": {
+    "message": "作者微信公众号"
+  },
+  "aboutWechatDesc": {
+    "message": "微信扫一扫关注作者公众号，获取最新更新与技术分享。"
+  },
+  "aboutThanksTitle": {
+    "message": "致谢"
+  },
+  "aboutThanksDesc": {
+    "message": "感谢原开源项目 ms-teams-sharepoint-downloader（作者 Brendan Gooden）提供的架构启发。"
+  },
+  "aboutOpenFullPage": {
+    "message": "打开完整关于页面"
+  },
   "lang_zh_Hans": {
     "message": "简体中文"
   },

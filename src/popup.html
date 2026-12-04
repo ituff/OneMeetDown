@@ -5,10 +5,11 @@
   <title>OneMeetDown</title>
   <link rel="stylesheet" href="modal.css">
   <style>
+    * { box-sizing: border-box; }
     body {
-      width: 350px;
+      width: 356px;
       margin: 0;
-      padding: 16px;
+      padding: 14px 16px 16px;
       background: var(--omd-bg);
       color: var(--omd-text);
       font: 13px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', sans-serif;
@@ -18,8 +19,8 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      padding-bottom: 12px;
-      margin-bottom: 12px;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
       border-bottom: 2px solid var(--omd-border);
     }
 
@@ -42,12 +43,45 @@
       font-family: ui-monospace, Menlo, Consolas, monospace;
     }
 
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 4px;
+      margin-bottom: 12px;
+      background: var(--omd-bg-elevated);
+      border: 1px solid var(--omd-border-strong);
+      border-radius: 8px;
+    }
+
+    .tab-btn {
+      border: none;
+      border-radius: 6px;
+      padding: 6px 10px;
+      background: transparent;
+      color: var(--omd-text-muted);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--omd-accent);
+      color: #ffffff;
+    }
+
+    .tab-panel[hidden] {
+      display: none;
+    }
+
     .status-pill {
       display: flex;
       align-items: center;
       gap: 8px;
       padding: 8px 10px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       border-radius: 7px;
       font-size: 12px;
       font-weight: 600;
@@ -86,13 +120,13 @@
     }
 
     .intro {
-      margin: 0 0 12px;
+      margin: 0 0 10px;
       color: var(--omd-text-muted);
-      font-size: 12.5px;
+      font-size: 12px;
     }
 
     .card {
-      margin: 0 0 12px;
+      margin: 0 0 10px;
       padding: 10px 12px;
       background: var(--omd-bg-elevated);
       border: 1px solid var(--omd-border-strong);
@@ -108,7 +142,7 @@
     }
 
     .env-group {
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .env-group:last-child {
@@ -125,7 +159,7 @@
       margin: 0;
       padding: 0;
       list-style: none;
-      line-height: 1.6;
+      line-height: 1.55;
       color: var(--omd-text-muted);
     }
 
@@ -138,7 +172,7 @@
       display: flex;
       flex-direction: column;
       gap: 4px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .setting-row:last-of-type {
@@ -162,14 +196,100 @@
       line-height: 1.45;
     }
 
+    /* About Tab Styles */
+    .about-kv {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--omd-border);
+      font-size: 12px;
+    }
+
+    .about-kv:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .about-kv-k {
+      color: var(--omd-text-dim);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .about-kv-v {
+      color: var(--omd-text);
+      font-weight: 600;
+      text-align: right;
+      word-break: break-all;
+    }
+
+    .about-kv-v a {
+      color: var(--omd-accent-text);
+      text-decoration: none;
+    }
+
+    .about-kv-v a:hover {
+      text-decoration: underline;
+    }
+
+    .qr-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .qr-img-wrap {
+      background: #ffffff;
+      padding: 8px;
+      border-radius: 10px;
+      border: 1px solid #e2e6ef;
+      margin-bottom: 8px;
+    }
+
+    .qr-img-wrap img {
+      display: block;
+      width: 152px;
+      height: 152px;
+      border-radius: 4px;
+    }
+
+    .qr-caption {
+      margin: 0;
+      font-size: 11.5px;
+      color: var(--omd-text-muted);
+      line-height: 1.45;
+    }
+
+    .open-about-btn {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid var(--omd-border-strong);
+      border-radius: 7px;
+      background: var(--omd-bg);
+      color: var(--omd-accent-text);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .open-about-btn:hover {
+      border-color: var(--omd-accent);
+      background: var(--omd-bg-format-hover);
+    }
+
     footer {
-      padding-top: 10px;
+      padding-top: 8px;
       border-top: 1px solid var(--omd-border);
       font-size: 11.5px;
       color: var(--omd-text-dim);
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
     .footer-row {
@@ -215,51 +335,86 @@
     <span id="version"></span>
   </header>
 
-  <div id="pageStatus" class="status-pill">
-    <span class="status-dot" aria-hidden="true"></span>
-    <span id="pageStatusText"></span>
-  </div>
+  <nav class="tabs" role="tablist">
+    <button type="button" class="tab-btn active" id="tabBtnHome" role="tab" aria-selected="true" data-tab="home" data-i18n="popupTabHome">Home</button>
+    <button type="button" class="tab-btn" id="tabBtnAbout" role="tab" aria-selected="false" data-tab="about" data-i18n="popupTabAbout">About</button>
+  </nav>
 
-  <p class="intro" data-i18n="popupIntro"></p>
-
-  <div class="card">
-    <h2 data-i18n="popupSettingsTitle"></h2>
-    <div class="setting-row">
-      <label for="uiLangSelect" data-i18n="popupUiLangLabel"></label>
-      <select id="uiLangSelect" class="omd-select">
-        <option value="auto" data-i18n="popupUiLangAuto"></option>
-        <option value="zh_CN">简体中文 (zh_CN)</option>
-        <option value="en">English (en)</option>
-        <option value="ja">日本語 (ja)</option>
-        <option value="de">Deutsch (de)</option>
-      </select>
+  <section id="panelHome" class="tab-panel">
+    <div id="pageStatus" class="status-pill">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="pageStatusText"></span>
     </div>
 
-    <div class="setting-row">
-      <label for="defaultTargetLangSelect" data-i18n="popupDefaultTargetLangLabel"></label>
-      <select id="defaultTargetLangSelect" class="omd-select"></select>
+    <p class="intro" data-i18n="popupIntro"></p>
+
+    <div class="card">
+      <h2 data-i18n="popupSettingsTitle"></h2>
+      <div class="setting-row">
+        <label for="uiLangSelect" data-i18n="popupUiLangLabel"></label>
+        <select id="uiLangSelect" class="omd-select">
+          <option value="auto" data-i18n="popupUiLangAuto"></option>
+          <option value="zh_CN">简体中文 (zh_CN)</option>
+          <option value="en">English (en)</option>
+          <option value="ja">日本語 (ja)</option>
+          <option value="de">Deutsch (de)</option>
+        </select>
+      </div>
+
+      <div class="setting-row">
+        <label for="defaultTargetLangSelect" data-i18n="popupDefaultTargetLangLabel"></label>
+        <select id="defaultTargetLangSelect" class="omd-select"></select>
+      </div>
+
+      <p class="note" data-i18n="popupTranslationEngineNote"></p>
     </div>
 
-    <p class="note" data-i18n="popupTranslationEngineNote"></p>
-  </div>
+    <div class="card">
+      <h2 data-i18n="popupSupportedSitesTitle"></h2>
+      <div class="env-group">
+        <div class="env-title" data-i18n="popupGroupGlobal"></div>
+        <ul>
+          <li><code>teams.microsoft.com</code> / <code>teams.cloud.microsoft</code></li>
+          <li><code>*.sharepoint.com</code></li>
+        </ul>
+      </div>
+      <div class="env-group">
+        <div class="env-title" data-i18n="popupGroup21Vianet"></div>
+        <ul>
+          <li><code>teams.microsoftonline.cn</code> / <code>teams.microsoft.cn</code></li>
+          <li><code>*.sharepoint.cn</code></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <div class="card">
-    <h2 data-i18n="popupSupportedSitesTitle"></h2>
-    <div class="env-group">
-      <div class="env-title" data-i18n="popupGroupGlobal"></div>
-      <ul>
-        <li><code>teams.microsoft.com</code> / <code>teams.cloud.microsoft</code></li>
-        <li><code>*.sharepoint.com</code></li>
-      </ul>
+  <section id="panelAbout" class="tab-panel" hidden>
+    <div class="card">
+      <h2 data-i18n="aboutInfoTitle"></h2>
+      <div class="about-kv">
+        <span class="about-kv-k" data-i18n="aboutVersionLabel"></span>
+        <span class="about-kv-v" id="aboutVersionVal"></span>
+      </div>
+      <div class="about-kv">
+        <span class="about-kv-k" data-i18n="aboutAuthorLabel"></span>
+        <span class="about-kv-v"><a id="aboutAuthorLink" href="https://github.com/ituff" target="_blank" rel="noopener noreferrer">ituff</a></span>
+      </div>
+      <div class="about-kv">
+        <span class="about-kv-k" data-i18n="aboutRepoLabel"></span>
+        <span class="about-kv-v"><a id="aboutRepoLink" href="https://github.com/ituff/OneMeetDown" target="_blank" rel="noopener noreferrer">ituff/OneMeetDown</a></span>
+      </div>
     </div>
-    <div class="env-group">
-      <div class="env-title" data-i18n="popupGroup21Vianet"></div>
-      <ul>
-        <li><code>teams.microsoftonline.cn</code> / <code>teams.microsoft.cn</code></li>
-        <li><code>*.sharepoint.cn</code></li>
-      </ul>
+
+    <div class="card qr-box">
+      <h2 data-i18n="aboutWechatTitle"></h2>
+      <div class="qr-img-wrap">
+        <img src="assets/wechat-qrcode.png" alt="WeChat Official Account QR Code">
+      </div>
+      <p class="qr-caption" data-i18n="aboutWechatDesc"></p>
     </div>
-  </div>
+
+    <button type="button" class="open-about-btn" id="openAboutPageBtn" data-i18n="aboutOpenFullPage"></button>
+  </section>
 
   <footer>
     <div class="footer-row">

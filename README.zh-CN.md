@@ -125,8 +125,20 @@ pwsh scripts/package-extension.ps1
 
 ---
 
-## 作者与开源协议
+## 作者、微信公众号与开源协议
 
 - **作者**：[ituff](https://github.com/ituff)
 - **项目地址**：[https://github.com/ituff/OneMeetDown](https://github.com/ituff/OneMeetDown)
 - **开源协议**：[MIT](LICENSE)
+
+<p align="center">
+  <img src="docs/images/wechat-qrcode.png" alt="作者微信公众号二维码" width="200" /><br/>
+  <sub>微信扫一扫关注作者公众号，获取最新更新与技术分享</sub>
+</p>
+
+<details>
+  <summary>预览：插件内置「关于」页面（可通过扩展弹窗「关于」标签页或扩展选项打开）</summary>
+  <p align="center">
+    <img src="docs/images/screenshot-about.png" alt="OneMeetDown 关于页面" width="76%" />
+  </p>
+</details>
